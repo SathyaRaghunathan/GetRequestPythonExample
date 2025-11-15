@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sathy\\OneDrive\\Desktop\\Projects on Github\\Python GET Request\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBFD0953-3FFF-4698-9461-690BCC46F2AC}|Python GET Request.pyproj|C:\\Users\\sathy\\OneDrive\\Desktop\\Projects on Github\\Python GET Request\\Python_GET_Request.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EBFD0953-3FFF-4698-9461-690BCC46F2AC}|Python GET Request.pyproj|solutionrelative:Python_GET_Request.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Python_GET_Request.py",
+              "DocumentMoniker": "C:\\Users\\sathy\\OneDrive\\Desktop\\Projects on Github\\Python GET Request\\Python_GET_Request.py",
+              "RelativeDocumentMoniker": "Python_GET_Request.py",
+              "ToolTip": "C:\\Users\\sathy\\OneDrive\\Desktop\\Projects on Github\\Python GET Request\\Python_GET_Request.py",
+              "RelativeToolTip": "Python_GET_Request.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-11-13T15:22:21.968Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
